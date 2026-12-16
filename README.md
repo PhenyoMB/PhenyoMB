@@ -22,8 +22,6 @@ I built a Windows domain with centralised security monitoring in Splunk, using W
 
 [Authentication investigation](https://github.com/PhenyoMB/active-directory-splunk-soc-lab/blob/main/05-rdp-investigation/README.md) · [Full project](https://github.com/PhenyoMB/active-directory-splunk-soc-lab)
 
-<p align="center"><a href="https://github.com/PhenyoMB/active-directory-splunk-soc-lab/blob/main/05-rdp-investigation/README.md"><img src="https://github.com/PhenyoMB/active-directory-splunk-soc-lab/raw/main/images/authentication-timeline.png" alt="Splunk authentication investigation timeline" width="85%"></a></p>
-
 ### [Wazuh SOC Home Lab](https://github.com/PhenyoMB/wazuh-soc-lab)
 
 I configured Windows and Linux endpoint monitoring, tested file integrity monitoring and custom detection rules, and validated an Active Response workflow that blocked a source IP during a controlled SSH password-guessing simulation. I documented the findings and recovery checks in an investigation report.
