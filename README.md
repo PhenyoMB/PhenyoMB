@@ -8,29 +8,29 @@
 
 ## About me
 
-I am a Computer Systems Engineering graduate with professional IT experience and a growing focus on cybersecurity. I am working towards a career in security operations, with particular interests in threat detection, log analysis, incident investigation and cloud security.
+I'm Phenyo Bareki, a Computer Systems Engineering graduate with experience in IT support. I'm looking for my first **Security Operations Centre (SOC) analyst** role.
 
-Through hands-on labs, I practise the workflow from collecting endpoint telemetry to investigating suspicious activity, validating detections and documenting findings. Working with Wazuh, Splunk and Microsoft Sentinel has reinforced my understanding that the core principles of security monitoring are transferable across SIEM platforms.
-
-I am open to entry-level SOC and security analyst opportunities.
+In my labs, I use Splunk, Wazuh and Microsoft Sentinel to investigate suspicious activity. Across all three platforms, I start with the same questions. Which account and host were involved? What changed? What evidence would I need to confirm my conclusion?
 
 ## Featured security projects
 
 ### [Active Directory & Splunk SOC Home Lab](https://github.com/PhenyoMB/active-directory-splunk-soc-lab)
 
-I built a Windows domain with centralised security monitoring in Splunk, using Windows Server 2025, Windows 11, Ubuntu and Kali Linux. I investigated simulated password guessing using SPL, correlating 20 failed authentication events with a subsequent successful authentication, and examined local account creation using Atomic Red Team.
+**What can 20 failed logons followed by one success tell us?** I built a Windows domain and used SPL to match the account, source IP and timestamps across 21 events from a controlled test. The successful logon was type 3 (network). It confirmed authentication, but I would need more evidence to confirm an interactive RDP session.
 
-[Authentication investigation](https://github.com/PhenyoMB/active-directory-splunk-soc-lab/blob/main/05-rdp-investigation/README.md) · [Full project](https://github.com/PhenyoMB/active-directory-splunk-soc-lab)
+I also used Atomic Red Team to simulate local account creation and traced the new account to its creator using Windows Security Event 4720.
+
+[Authentication investigation](https://github.com/PhenyoMB/active-directory-splunk-soc-lab/blob/main/05-rdp-investigation/README.md) · [Account creation evidence](https://github.com/PhenyoMB/active-directory-splunk-soc-lab/blob/main/06-atomic-red-team/README.md)
 
 ### [Wazuh SOC Home Lab](https://github.com/PhenyoMB/wazuh-soc-lab)
 
-I configured Windows and Linux endpoint monitoring, tested file integrity monitoring and custom detection rules, and validated an Active Response workflow that blocked a source IP during a controlled SSH password-guessing simulation. I documented the findings and recovery checks in an investigation report.
+I monitored file changes on Windows and Linux and refined a detection rule for repeated SSH failures. During a controlled test, I verified that Wazuh Active Response blocked the source IP and that connectivity returned after the block was lifted.
 
 [Active Response](https://github.com/PhenyoMB/wazuh-soc-lab/blob/main/3.%20Active%20Response/README.md) · [Investigation report](https://github.com/PhenyoMB/wazuh-soc-lab/blob/main/4.%20Investigation%20Report/README.md)
 
 ### [Microsoft Sentinel & Azure Security Labs](https://github.com/PhenyoMB/cloud-security-labs)
 
-I configured Windows security event collection, a KQL near-real-time analytics rule for privileged group membership changes, and incident assignment automation. I validated the workflow through simulated privilege escalation.
+I configured Windows Security event collection and set up a near-real-time KQL rule for group membership changes. When I tested the rule by adding a user to the local Administrators group, Sentinel generated three incidents. I checked that the automation rule assigned all three to the intended analyst.
 
 [Detection and automation](https://github.com/PhenyoMB/cloud-security-labs/blob/main/Configure%20SIEM%20security%20operations%20using%20Microsoft%20Sentinel/03-Configure%20Microsoft%20Sentinel%20Data%20Collection%20Rules/README.md) · [Simulation results](https://github.com/PhenyoMB/cloud-security-labs/blob/main/Configure%20SIEM%20security%20operations%20using%20Microsoft%20Sentinel/04-%20Simulated%20Attacks/README.md)
 
@@ -65,7 +65,7 @@ I configured Windows security event collection, a KQL near-real-time analytics r
 ![Nmap](https://img.shields.io/badge/Nmap-334155?style=flat-square)
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-334155?style=flat-square&logo=burpsuite)
 
-## Additional practical experience
+## NetworkWalks cybersecurity labs
 
 | NetworkWalks internship | Focus |
 | --- | --- |
@@ -85,4 +85,4 @@ I am currently preparing for the Microsoft SC-200 examination and developing my 
 
 All security testing documented here is conducted in controlled or authorised learning environments. I distinguish observed evidence from assumptions and document limitations where telemetry is incomplete.
 
-**Connect with me:** [LinkedIn](https://www.linkedin.com/in/phenyo-bareki/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/phenyo-bareki/)
